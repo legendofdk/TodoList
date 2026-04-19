@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Organize Pro",
+    "slug": "organize-pro",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "organizepro",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": ["**/*"],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#171930"
+      }
+    }
+  }
+}
